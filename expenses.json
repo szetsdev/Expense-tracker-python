@@ -1,0 +1,36 @@
+[
+    {
+        "date": "28092025",
+        "category": "mac",
+        "description": "pago",
+        "amount": 100.0
+    },
+    {
+        "date": "28092025",
+        "category": "Food",
+        "description": "patsy",
+        "amount": 100.0,
+        "type": "expense"
+    },
+    {
+        "date": "28092025",
+        "category": "intelaf",
+        "description": "pagos",
+        "amount": 100.0,
+        "type": "expense"
+    },
+    {
+        "date": "28092025",
+        "category": "comida",
+        "description": "pollo",
+        "amount": 1000.0,
+        "type": "expense"
+    },
+    {
+        "date": "03092025",
+        "category": "sueldo",
+        "description": "pago primer 1st fortnight",
+        "amount": 5400.0,
+        "type": "income"
+    }
+]
